@@ -10,12 +10,5 @@ A C program that uses the **A* algorithm** to find the optimal path from the ent
 - Marks the optimal path from start to finish
 - Handles rooms of size 10x10 up to 20x20
 
-## Files
-- `main.c` – Main program implementing the A* algorithm and priority queue
-- Additional helper files (if any) for queue and node management
+This project focuses on algorithm and data-structure design in C to support A* pathfinding and structured state/node management in accordance with the course assignment requirements.
 
-## Usage
-
-### Compile
-```bash
-gcc -o astar main.c -lm
